@@ -1,0 +1,6 @@
+gradio
+pypdf
+python-docx
+google-generativeai
+openai
+python-dotenv

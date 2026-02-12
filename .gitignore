@@ -1,0 +1,13 @@
+# Ignore virtual environment
+venv/
+
+# Ignore Python cache files
+__pycache__/
+
+# Ignore Gradio cache files
+.gradio/
+
+# Ignore requirements.txt
+
+# Ignore .env
+.env
